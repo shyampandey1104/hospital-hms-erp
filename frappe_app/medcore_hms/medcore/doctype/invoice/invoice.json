@@ -1,0 +1,53 @@
+{
+  "doctype": "DocType",
+  "name": "Invoice",
+  "module": "MedCore",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "invoice_no",
+      "fieldtype": "Data",
+      "label": "Invoice #",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient_name",
+      "fieldtype": "Data",
+      "label": "Patient",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "payer",
+      "fieldtype": "Data",
+      "label": "Payer / TPA",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "amount",
+      "fieldtype": "Float",
+      "label": "Amount (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Paid\nPending\nApproved\nOverdue"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

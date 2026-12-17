@@ -1,0 +1,60 @@
+{
+  "doctype": "DocType",
+  "name": "Appointment",
+  "module": "MedCore",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "token_no",
+      "fieldtype": "Data",
+      "label": "Token",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "patient_name",
+      "fieldtype": "Data",
+      "label": "Patient",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "doctor_name",
+      "fieldtype": "Data",
+      "label": "Doctor",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "visit_date",
+      "fieldtype": "Date",
+      "label": "Date",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "fee",
+      "fieldtype": "Float",
+      "label": "OPD Fee (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Scheduled\nIn Progress\nCompleted\nCancelled"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}

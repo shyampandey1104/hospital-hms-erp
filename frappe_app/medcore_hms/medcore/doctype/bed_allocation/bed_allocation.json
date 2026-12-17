@@ -1,0 +1,54 @@
+{
+  "doctype": "DocType",
+  "name": "Bed Allocation",
+  "module": "MedCore",
+  "autoname": "hash",
+  "fields": [
+    {
+      "fieldname": "bed_code",
+      "fieldtype": "Data",
+      "label": "Bed Code",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "ward",
+      "fieldtype": "Select",
+      "label": "Ward",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "ICU\nPrivate Deluxe\nSemi-Private\nGeneral Ward\nNICU"
+    },
+    {
+      "fieldname": "patient_name",
+      "fieldtype": "Data",
+      "label": "Occupant",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "daily_rate",
+      "fieldtype": "Float",
+      "label": "Rate/Day (INR)",
+      "in_list_view": 1,
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "fieldtype": "Select",
+      "label": "Status",
+      "in_list_view": 1,
+      "reqd": 1,
+      "options": "Occupied\nActive\nPending"
+    }
+  ],
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1
+    }
+  ]
+}
